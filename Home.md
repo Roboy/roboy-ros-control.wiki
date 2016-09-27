@@ -1,3 +1,6 @@
-Welcome to the ros_control wiki!
+Welcome to the roboy-ros-control wiki!
 
-The Goal of this Project is to integrate the Myorobotics Hardware Control into ROS Framework.
+The goal of this project are:
+* integrate the Myorobotics Hardware Control into ROS Framework
+* simulate roboy in gazebo
+* make roboy walk the walk
